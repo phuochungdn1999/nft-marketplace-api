@@ -1,5 +1,8 @@
 # NFT Marketplace API
 
+[![CI/CD](https://github.com/phuochungdn1999/nft-marketplace-api/actions/workflows/ci.yml/badge.svg)](https://github.com/phuochungdn1999/nft-marketplace-api/actions/workflows/ci.yml)
+
+
 Production-shaped Go REST API for an NFT marketplace. Wallet-signature login (no passwords), JWT sessions, listings + offers, Postgres.
 
 ## Highlights
